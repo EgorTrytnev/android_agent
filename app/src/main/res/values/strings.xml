@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Egoridze</string>
+    <string name="agent_channel_name">Voice Agent</string>
+    <string name="agent_channel_description">Foreground service for the Egoridze voice agent</string>
+    <string name="agent_notification_title">Egoridze слушает</string>
+    <string name="agent_notification_text">Голосовой агент активен</string>
+    <string name="notification_listener_label">Egoridze media controller</string>
+</resources>
